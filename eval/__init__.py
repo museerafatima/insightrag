@@ -1,0 +1,1 @@
+"""Offline evaluation package for InsightRAG retrieval and faithfulness metrics."""

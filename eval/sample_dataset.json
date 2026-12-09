@@ -1,0 +1,45 @@
+{
+  "documents": [
+    {
+      "filename": "hr_leave_and_benefits_handbook.md",
+      "content": "# Paid Time Off (PTO) & Annual Leave\n\nFull-time salaried employees accrue 20 days (160 hours) of Paid Time Off (PTO) per calendar year, accrued biweekly. Employees may carry over up to 5 unused PTO days into the next calendar year, which must be used by March 31.\n\n## Parental Leave\n\nPrimary caregivers are eligible for 16 weeks of 100% paid parental leave after completing 6 months of continuous employment. Secondary caregivers receive 6 weeks of 100% paid parental leave.\n\n## Remote & Hybrid Work Policy\n\nStandard hybrid employees work on-site Tuesday through Thursday and may work remotely on Monday and Friday. Fully remote roles require written approval from the Department VP and People Operations. Employees working remotely must remain reachable on Slack during core collaboration hours (10:00 AM to 4:00 PM local time).\n\n## Expense Reimbursement\n\nBusiness travel, client meals, and pre-approved home office equipment up to $500 per year must be submitted in Expensify within 30 calendar days of the transaction date with itemized receipts. Alcohol purchases are not reimbursable."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "How many days of PTO do full-time employees accrue per year and how many can carry over?",
+      "expected_section": "Paid Time Off (PTO) & Annual Leave",
+      "expected_keywords": ["20 days", "160 hours", "5 unused", "March 31"],
+      "should_refuse": false
+    },
+    {
+      "id": "q2",
+      "question": "How much paid parental leave do primary and secondary caregivers receive?",
+      "expected_section": "Parental Leave",
+      "expected_keywords": ["16 weeks", "6 weeks", "6 months"],
+      "should_refuse": false
+    },
+    {
+      "id": "q3",
+      "question": "What are the required in-office days and core collaboration hours for hybrid employees?",
+      "expected_section": "Remote & Hybrid Work Policy",
+      "expected_keywords": ["Tuesday through Thursday", "10:00 AM", "4:00 PM"],
+      "should_refuse": false
+    },
+    {
+      "id": "q4",
+      "question": "Within how many days must expense reimbursements be submitted and what is the home office stipend limit?",
+      "expected_section": "Expense Reimbursement",
+      "expected_keywords": ["30 calendar days", "$500", "itemized receipts"],
+      "should_refuse": false
+    },
+    {
+      "id": "q5",
+      "question": "What is the company tuition reimbursement budget for graduate degrees?",
+      "expected_section": null,
+      "expected_keywords": [],
+      "should_refuse": true
+    }
+  ]
+}
